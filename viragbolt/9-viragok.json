@@ -1,0 +1,91 @@
+{
+  "flowers": [
+    {
+      "id": 1,
+      "name": "Rózsa",
+      "photo": "https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&w=800&q=80",
+      "type": "cut",
+      "price": 6490,
+      "stock": 3,
+      "colors": ["piros", "fehér"],
+      "fragrant": true,
+      "description": "Klasszikus, illatos rózsacsokor különleges alkalmakra."
+    },
+    {
+      "id": 2,
+      "name": "Tulipán",
+      "photo": "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=800&q=80",
+      "type": "cut",
+      "price": 990,
+      "stock": 18,
+      "colors": ["sárga", "rózsaszín"],
+      "fragrant": false,
+      "description": "Vidám színes tulipánok, amelyek tavaszi hangulatot hoznak otthonába."
+    },
+    {
+      "id": 3,
+      "name": "Liliom",
+      "photo": "https://images.unsplash.com/photo-1568272651409-bb2abca1a4a1?auto=format&fit=crop&w=800&q=80",
+      "type": "cut",
+      "price": 3490,
+      "stock": 0,
+      "colors": ["fehér"],
+      "fragrant": true,
+      "description": "Elegáns fehér liliom erőteljes, kellemes illattal."
+    },
+    {
+      "id": 4,
+      "name": "Orchidea",
+      "photo": "https://images.unsplash.com/photo-1566907225472-4c1b3a8d3a0f?auto=format&fit=crop&w=800&q=80",
+      "type": "potted",
+      "price": 12990,
+      "stock": 5,
+      "colors": ["lila", "fehér"],
+      "fragrant": false,
+      "description": "Hosszú ideig virágzó, igényes megjelenésű cserepes orchidea."
+    },
+    {
+      "id": 5,
+      "name": "Levélbimbós",
+      "photo": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=800&q=80",
+      "type": "potted",
+      "price": 2490,
+      "stock": 12,
+      "colors": [],
+      "fragrant": false
+    },
+    {
+      "id": 6,
+      "name": "Napraforgó",
+      "photo": "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=800&q=80",
+      "type": "cut",
+      "price": 1290,
+      "stock": 2,
+      "colors": ["sárga"],
+      "fragrant": false,
+      "description": "Napsugaras sárga virágok, amelyek feldobják a napot."
+    },
+    {
+      "id": 7,
+      "name": "Nagy sás",
+      "photo": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80",
+      "type": "potted",
+      "price": 5990,
+      "stock": 8,
+      "colors": ["zöld"],
+      "fragrant": false,
+      "description": "Dekoratív zöld növény modern és természetes otthonokba."
+    },
+    {
+      "id": 8,
+      "name": "Gerbera",
+      "photo": "https://images.unsplash.com/photo-1596438459194-f275f413d6ff?auto=format&fit=crop&w=800&q=80",
+      "type": "cut",
+      "price": 1890,
+      "stock": 1,
+      "colors": ["narancs", "rózsaszín"],
+      "fragrant": false,
+      "description": ""
+    }
+  ]
+}
